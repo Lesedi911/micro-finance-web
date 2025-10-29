@@ -1,0 +1,19 @@
+{
+  "name": "lediglow-microfinance",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "npm-run-all -p dev:*",
+    "dev:backend": "npm --workspace backend run dev",
+    "dev:frontend": "npm --workspace frontend run dev",
+    "db:push": "npm --workspace backend run db:push",
+    "test": "npm --workspace backend test"
+  },
+  "devDependencies": {
+    "npm-run-all": "4.1.5"
+  }
+}
